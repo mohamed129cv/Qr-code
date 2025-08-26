@@ -1,0 +1,42 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+.Qr-code {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #d5e1ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.Qr-code .card {
+  max-width: 320px;
+  background-color: #fff;
+  border-radius: 25px;
+  padding: 16px;
+  text-align: center;
+}
+
+.Qr-code .card .card-img {
+  max-width: 288px;
+}
+.Qr-code .card .card-img img {
+  height: 288px;
+  max-width: 288px;
+}
+.Qr-code .card .card-body {
+  line-height: 200%;
+  font-weight: 300;
+}
+.Qr-code .card .card-body .card-text {
+  color: #68778d;
+}
+@media screen and (max-width: 900px) {
+  .Qr-code {
+    height: 100%;
+    padding: 80px 10px;
+  }
+}
